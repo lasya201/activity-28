@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h3>Sorted Array:</h3>
+  <p id="result"></p>
+
+  <button onclick="sortAsc()">Ascending</button>
+  <button onclick="sortDesc()">Descending</button>
+
+  <script>
+    let array = [4, 1, 7, 3, 9];
+    let mapped = array.map(x => x * 2)
+
+    function sortAsc() {
+      let sorted = [...mapped].sort((a, b) => a - b);
+      document.getElementById("result").innerText = sorted.join(", ");
+    }
+
+    function sortDesc() {
+      let sorted = [...mapped].sort((a, b) => b - a);
+      document.getElementById("result").innerText = sorted.join(", ");
+    }
+
+    
+    document.getElementById("result").innerText = mapped.join(", ");
+  </script>
+</body>
+</html>
+
